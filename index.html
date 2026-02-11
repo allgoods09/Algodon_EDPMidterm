@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="logo">MyPortfolio</div>
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+        <nav>
+            <ul>
+                <li><a href="#hero" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#video" class="nav-link">Featured Video</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <!-- Hero Section with Galaxy Parallax -->
+    <section class="hero" id="hero">
+        <div class="stars"></div>
+        <div class="stars2"></div>
+        <div class="stars3"></div>
+        <div class="hero-content">
+            <h1>Hi, I'm Cristino Algodon III</h1>
+            <p>aspiring web developer & designer</p>
+        </div>
+        <div class="scroll-down">scroll down</div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Me</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <p>Hey there! I'm a student learning web development and loving every minute of it. Started coding last year and haven't looked back since.</p>
+                <p>Currently exploring JavaScript, React, and trying to build cool stuff that actually works. Still making lots of mistakes but that's how we learn right?</p>
+                <p>When I'm not coding you can find me binge-watching tutorials or debugging why my CSS won't center properly lol</p>
+            </div>
+            <div class="about-img">
+                <div class="img-placeholder"><img src="media/profile.jpg" alt="profile"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+        <h2>My Projects</h2>
+        <p class="section-desc">here are some things I've been working on</p>
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-img"><img src="media/e-com.png" alt="e-com"></div>
+                <div class="project-info">
+                    <h3>E-Commerce Site</h3>
+                    <p>A practice project for an online store. Used HTML/CSS/JS and learned a lot about responsive design.</p>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-img"><img src="media/weather.webp" alt="weather"></div>
+                <div class="project-info">
+                    <h3>Weather App</h3>
+                    <p>Used an API for the first time. Took forever to figure out but finally works.</p>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-img"><img src="media/todo.webp" alt="todo"></div>
+                <div class="project-info">
+                    <h3>Todo App</h3>
+                    <p>Classic beginner project. Added some animations and local storage to make it more fun.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Section -->
+    <div class="video-section" id="video">
+        <h2>Featured Video</h2>
+        <p class="section-desc">check out this cool video</p>
+        <div class="video-container" id="videoContainer">
+            <video id="featuredVideo" loop muted>
+                <source src="media/video.mp4" type="video/mp4">
+            </video>
+            <div class="video-overlay" id="videoOverlay">
+                <div class="play-btn"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Skills -->
+    <section id="skills">
+        <h2>Skills</h2>
+        <p class="section-desc">what I'm learning and working with</p>
+        <div class="skills-grid">
+            <div class="skill-item">
+                <div class="skill-icon">💻</div>
+                <h3>HTML & CSS</h3>
+                <p>Pretty comfortable with these now</p>
+            </div>
+            <div class="skill-item">
+                <div class="skill-icon">⚡</div>
+                <h3>JavaScript</h3>
+                <p>Still learning but getting better</p>
+            </div>
+            <div class="skill-item">
+                <div class="skill-icon">🎨</div>
+                <h3>Design</h3>
+                <p>Basic Figma and UI concepts</p>
+            </div>
+            <div class="skill-item">
+                <div class="skill-icon">📱</div>
+                <h3>Responsive</h3>
+                <p>Mobile-first approach</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <h2>Get In Touch</h2>
+        <div class="contact-content">
+            <p>Want to chat about web dev or work on a project together? Hit me up!</p>
+            <div class="contact-links">
+                <a href="mailto:youremail@example.com" class="contact-btn">Email</a>
+                <a href="#" class="contact-btn">GitHub</a>
+                <a href="#" class="contact-btn">LinkedIn</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>made with ☕ and lots of Stack Overflow © 2024</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
